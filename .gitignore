@@ -1,0 +1,18 @@
+# Temporary report build artifacts
+build_pdf.py
+SHA256_Hardware_Accelerator_Report.html
+
+# Vivado & simulation temporary files
+*.log
+*.jou
+*.str
+*.pb
+*.wdb
+*.vcd
+*.vvp
+.Xil/
+xsim.dir/
+
+# OS files
+Thumbs.db
+.DS_Store
